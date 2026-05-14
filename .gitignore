@@ -1,0 +1,17 @@
+.env
+.git/
+.git2/
+.venv/
+__pycache__/
+*.pyc
+*.log
+.idea/
+tmp/
+rendered_report/
+DeepStudy_提交版_*.zip
+DeepStudy_提交版_*/
+materials/
+data/*.json
+history/chat_history.txt
+history/feishu_events.log
+outputs/*.md
